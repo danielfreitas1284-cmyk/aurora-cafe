@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Aurora Café</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="container nav">
+    <span class="logo">☕ Aurora Café</span>
+    <button id="menu-btn" aria-label="Abrir menu">☰</button>
+    <nav>
+      <ul id="menu">
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#faq">Dúvidas</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="container">
+      <h1>O café que começa o seu dia do jeito certo</h1>
+      <p>Grãos selecionados, torra artesanal e um ambiente tranquilo para trabalhar, ler ou encontrar amigos.</p>
+      <a href="#contato" class="btn">Reservar uma mesa</a>
+    </div>
+  </section>
+
+  <section id="sobre">
+    <div class="container">
+      <h2>Por que escolher a Aurora?</h2>
+      <div class="cards">
+        <div class="card"><div class="icon">🌱</div><h3>Grãos selecionados</h3><p>Direto de pequenos produtores, com torra feita toda semana.</p></div>
+        <div class="card"><div class="icon">🥐</div><h3>Padaria própria</h3><p>Pães, bolos e salgados assados na hora, todos os dias.</p></div>
+        <div class="card"><div class="icon">📶</div><h3>Wi-Fi e tomadas</h3><p>Espaço pensado para quem quer trabalhar com calma.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <h2>Perguntas frequentes</h2>
+      <div class="faq-item"><button class="faq-q">Vocês abrem aos domingos? <span>+</span></button><div class="faq-a">Sim, das 8h às 14h.</div></div>
+      <div class="faq-item"><button class="faq-q">Aceitam reservas? <span>+</span></button><div class="faq-a">Aceitamos reservas para grupos de até 10 pessoas pelo formulário abaixo.</div></div>
+      <div class="faq-item"><button class="faq-q">Tem opções veganas? <span>+</span></button><div class="faq-a">Temos bebidas vegetais e vários itens de padaria veganos.</div></div>
+    </div>
+  </section>
+
+  <section id="contato">
+    <div class="container">
+      <h2>Fale com a gente</h2>
+      <form id="form" novalidate>
+        <div><input type="text" id="nome" placeholder="Seu nome"><div class="erro" id="erro-nome"></div></div>
+        <div><input type="email" id="email" placeholder="Seu e-mail"><div class="erro" id="erro-email"></div></div>
+        <div><textarea id="mensagem" rows="4" placeholder="Sua mensagem"></textarea><div class="erro" id="erro-mensagem"></div></div>
+        <button type="submit" class="btn">Enviar</button>
+      </form>
+      <p id="msg-sucesso"></p>
+    </div>
+  </section>
+</main>
+
+<footer>© <span id="ano"></span> Aurora Café. Todos os direitos reservados.</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
