@@ -14,9 +14,6 @@ Landing page de uma cafeteria fictícia feita com HTML, CSS e JavaScript puros, 
 - Formulário com validação no navegador
 - Modo escuro automático
 
-## Como executar
-
-Baixe o projeto (**Code → Download ZIP**), extraia e abra o `index.html` no navegador.
 
 ## Arquivos
 
